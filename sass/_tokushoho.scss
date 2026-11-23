@@ -1,0 +1,62 @@
+@charset "UTF-8";
+@use "variables" as *;
+@use "mixin" as *;
+
+.legal__title {
+  margin: 20px 0;
+}
+.legal__lead {
+  margin-bottom: 10px;
+}
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid $c-border;
+
+  th,
+  td {
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid $c-border;
+    font-size: 0.875rem;
+    line-height: 1.8;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  td > :first-child {
+    margin-top: 0;
+  }
+
+  th p,
+  td p {
+    margin: 0;
+  }
+
+  // 項目名：1行にする
+  th {
+    width: 1%;               // 幅を、中身の長さに合わせて、せまくする
+    white-space: nowrap;     // 折り返さない
+    background: rgba($c-accent-light, 0.35);
+    font-weight: 700;
+    color: $c-primary-dark;
+  }
+
+  
+  // スマホ：項目名と内容を、縦にならべる
+  @media (max-width: 639px) {
+    th,
+    td {
+      display: block;
+      width: 100%;
+    }
+    th {
+      white-space: normal;   // スマホでは、折り返してよい（はみ出し防止）
+      border-bottom: none;
+    }
+  }
+}
+.legal__date {
+  margin: 10px 0;
+}

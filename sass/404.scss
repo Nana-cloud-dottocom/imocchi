@@ -1,0 +1,263 @@
+// ==========================================================
+// さつまいもカフェ いもっち - 404.scss
+// ==========================================================
+@use "variables" as *;
+@use "mixin";
+// ---------- 変数 ----------
+$font-base: 'Zen Maru Gothic', sans-serif;
+
+$c-bg: #fffdf9;
+$c-tint: #fff8f6;
+$c-text: #2d150b;
+$c-text-sub: #524347;
+$c-primary: #8e4362;
+$c-primary-dark: #712c4a;
+$c-brown: #835500;
+$c-accent: #fcb650;
+$c-accent-light: #ffddb4;
+$c-pink-light: #ffd9e4;
+$c-border: #eeddd2;
+$c-footer: #4a3428;
+$c-footer-text: #ffe2d8;
+
+// ---------- ミックスイン ----------
+@mixin md { @media (min-width: 768px) { @content; } }
+
+// ---------- ベース ----------
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { height: 100%; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  font-family: $font-base;
+  background: $c-bg;
+  color: $c-text;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.container { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.material-symbols-outlined { font-size: 1.25rem; line-height: 1; }
+
+// ---------- ヘッダー ----------
+.header {
+  background: rgba($c-bg, 0.95);
+  border-bottom: 1px solid rgba($c-border, 0.8);
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    height: 5rem;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  &__mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: $c-primary;
+    color: $c-accent-light;
+    transition: transform 0.3s;
+    .material-symbols-outlined { font-size: 1.5rem; }
+  }
+  
+
+  &__text { display: flex; flex-direction: column; }
+  &__name {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: $c-primary-dark;
+    letter-spacing: -0.025em;
+    line-height: 1;
+  }
+  &__sub {
+    margin-top: 0.25rem;
+    font-size: 10px;
+    font-weight: 700;
+    color: $c-brown;
+    letter-spacing: 0.1em;
+  }
+}
+
+// ---------- ボタン ----------
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+
+  span {
+    z-index: 1;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: $c-accent;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease-in-out;
+  }
+
+  &:hover {
+    cursor: pointer;
+    color: $c-btn;
+
+    &::before {
+      transform: translateX(0);
+    }
+  }
+
+  &--primary {
+    background: $c-primary;
+    color: #fff;
+  }
+}
+
+// ---------- 404メッセージ ----------
+.error {
+  flex: 1;
+  background: $c-tint;
+  display: flex;
+  align-items: center;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    text-align: center;
+    @include md { padding-top: 5rem; padding-bottom: 5rem; }
+  }
+
+  &__en {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: $c-primary;
+    letter-spacing: 0.2em;
+  }
+
+  // 「4 🍠 4」の大きな数字
+  &__code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1.5rem;
+    font-size: 6rem;
+    font-weight: 900;
+    line-height: 1;
+    color: $c-primary;
+    @include md { font-size: 9rem; gap: 1rem; }
+  }
+
+  // ゆらゆら動くおいも
+  &__potato {
+    display: inline-block;
+    animation: wobble 2.4s ease-in-out infinite;
+    @media (prefers-reduced-motion: reduce) { animation: none; }
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    @include md { font-size: 2rem; }
+  }
+
+  &__text {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: $c-text-sub;
+    line-height: 1.8;
+    @include md { font-size: 1rem; }
+  }
+
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid $c-border;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: $c-text-sub;
+
+    a {
+      transition: color 0.2s;
+      &:hover { color: $c-primary-dark; text-decoration: underline; }
+    }
+  }
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+// ---------- フッター ----------
+.footer {
+  padding: 3rem 0;
+  background: $c-footer;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba($c-footer-text, 0.8);
+  &__legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    // padding-top: 2rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+
+    a {
+      color: $c-footer-text;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s;
+      &:hover {
+        color: $c-pink-light;
+      }
+    }
+  }
+  &__copy {
+    padding-top: 1rem;
+  }
+}

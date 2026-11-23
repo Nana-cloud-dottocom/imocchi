@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>さつまいもカフェ いもっち</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&amp;family=Zen+Maru+Gothic:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- ファビコン -->
+    <link rel="shortcut icon" href="img/favicon.jpg" />
+    <!-- Slick（style.css より前に読み込む） -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"
+    />
+    <!-- SCSSをコンパイルしたCSS -->
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- インスタグラムアイコン -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="index.html">
+          <img src="img/logo.jpg" alt="ロゴ" />
+        </a>
+        <nav class="nav">
+          <a href="#concept">コンセプト</a>
+          <a href="#recommend">いもっちのおすすめ</a>
+          <a href="#menu">メニュー</a>
+          <a href="#shop">オンラインショップ</a>
+          <a href="#access">アクセス</a>
+        </nav>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="navi">
+          <img src="img/logo.jpg" alt="ロゴ" />
+          <ul>
+            <li>
+              <a href="#concept">コンセプト</a>
+            </li>
+            <li>
+              <a href="#recommend">いもっちのおすすめ</a>
+            </li>
+            <li>
+              <a href="#menu">メニュー</a>
+            </li>
+            <li>
+              <a href="#shop">オンラインショップ</a>
+            </li>
+            <li>
+              <a href="#access">アクセス</a>
+            </li>
+          </ul>
+        </div>
+        <div class="mask"></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ファーストビュー -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <div class="pill pill--gold hero__tag">
+              <span class="material-symbols-outlined icon--16">spa</span
+              >岐阜県山県市・自家農園
+            </div>
+            <div class="hero__title-box">
+              <h1 class="hero__title">
+                ほくほく、しあわせ。<br /><span>おいも日和</span>
+              </h1>
+              <p class="hero__lead">農家夫婦が営むさつまいもカフェ いもっち</p>
+            </div>
+            <div class="hero__buttons">
+              <a class="btn btn--primary" href="#menu">
+                <span class="material-symbols-outlined icon--20"
+                  >restaurant_menu</span
+                ><span>メニューを見る</span>
+              </a>
+              <a class="btn-access btn--accent" href="#access">
+                <span class="material-symbols-outlined icon--20">pin_drop</span
+                ><span>店舗アクセス</span>
+              </a>
+            </div>
+            <div class="hero__note">
+              <span class="material-symbols-outlined icon--16 icon--fill"
+                >star</span
+              >
+              本日焼きたて「紅はるか蜜芋」提供中
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="hero__photo">
+              <div class="fade">
+                <ul>
+                  <li>
+                    <img src="img/fv.jpg" alt="焼き芋" />
+                  </li>
+                  <li>
+                    <img src="img/menu2.jpg" alt="モンブラン" />
+                  </li>
+                  <li>
+                    <img src="img/menu4.jpg" alt="カレー" />
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- コンセプト -->
+      <section class="section section--tint" id="concept">
+        <div class="container">
+          <div class="section-head concept-head">
+            <span class="section-head__en">OUR CONCEPT</span>
+            <h2>
+              本当に美味しいさつまいもを、<br />採れたての場所でそのまま味わってもらいたい
+            </h2>
+            <div class="section-head__line"></div>
+          </div>
+
+          <div class="features">
+            <!-- こだわり01 -->
+            <div class="feature1-3">
+              <div class="feature1-3__img">
+                <img
+                  alt="土作りからこだわる自家栽培の安心おいも"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaGDgLZHmkI_1RLgr-X484iAg_rmV5lPgXhNCt1IwwOETc50PwX-pHGuBbG3UpMsw191Swm4QY_JxlCFY9bNCTBuQqa0gdS5Oq1MRlFNHdSy3acREpNNN_xyjb3Ilwq4gqQtLD70RESBJOVOUBWuA-BHRysPb6L21kHJeWW_2uApnGY8B4L_7tIjN5hYofW342rGjvXLv-ujO36tisHOZBp6Qt81zlTKP6xmm1tfA"
+                />
+              </div>
+              <div class="feature1-3__body">
+                <div class="feature1-3__title-row">
+                  <div class="feature1-3__num feature1-3__num--pink">01</div>
+                  <h3>土作りからこだわる自家栽培</h3>
+                </div>
+                <p>
+                  岐阜県山県市の豊かな清流と寒暖差を活かし、米ぬか発酵堆肥と減農薬で土壌を育成。お子様からご年配の方まで安心して皮ごと召し上がっていただけます。
+                </p>
+                <div class="feature1-3__tag">
+                  <span class="material-symbols-outlined icon--16">eco</span>
+                  <span>農園直送・減農薬・自然循環栽培</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- こだわり02 -->
+            <div class="feature2 feature--reverse">
+              <div class="feature2__body">
+                <div class="feature2__title-row">
+                  <div class="feature2__num feature2__num--gold">02</div>
+                  <h3>糖度を極限まで引き出す長期熟成と壺焼き</h3>
+                </div>
+                <p>
+                  収穫後、温度と湿度を徹底管理した専用蔵で60日以上じっくり熟成。特注の薪窯・壺で遠赤外線加熱し、蜜が滴る黄金色の仕上がりに。
+                </p>
+                <div class="feature2__tag">
+                  <span class="material-symbols-outlined icon--16"
+                    >local_fire_department</span
+                  >
+                  <span>蔵熟成60日以上・遠赤外線壺焼き製法</span>
+                </div>
+              </div>
+              <div class="feature2__img">
+                <img
+                  alt="壺の中でじっくりと焼かれる壺焼き芋の様子"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB28ZXVoqUMZJJ0r504r1Sw0IXMzTs3u-JkGvOuo909PO-7jA8YodBI2c6JtydafDm5rXg9IRd5HYhodL98cwYyFhiTlMosISZHYTp8ZRJOELHiJ6IGYhSa1I1jLZD1tbcnuaEuFEcC4Dt7Ug-0c7j8mwhIs7WncN_QdpBy-3ebIhmJcCzYBafsk3SdelqPo7Uyy91UB8g13s_WwI-tZelgziOJk_Z-_s-HSKV5IIQ"
+                />
+              </div>
+            </div>
+
+            <!-- こだわり03 -->
+            <div class="feature1-3">
+              <div class="feature1-3__img">
+                <img
+                  alt="オーブンの天板に並べられ香ばしく焼き上げられる手作りスイートポテト"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7zjilpDjsR825SfceBits1jj0fUs-n8FKjZxj9eZgL_D7HrAb_SoM5X2AmoeaiBz4aMjoB-RZCMr19MMZHhutzjMWR1G_AhFKFMvwgC2SR3RTwptjzgk3Nt3uv2Lu_nK9QbxZoNo1ic4lzF5c-Ad2rudBacfR1EfiJj377lOVsrE0Dsw-KSH1tPUbIXhsrc-hzSvxzoQMzAjZJeiPCzZrKJEku4fhjXGpiDbY-tI"
+                />
+              </div>
+              <div class="feature1-3__body">
+                <div class="feature1-3__title-row">
+                  <div class="feature1-3__num feature1-3__num--pink">03</div>
+                  <h3>素材本来の甘みを活かした無添加手作りスイーツ</h3>
+                </div>
+                <p>
+                  砂糖や人工甘味料を極力使わず、お芋本来の持つ自然な甘みとコクを活かしたカフェスイーツ。毎日お店で一つひとつ丁寧に手作りしています。
+                </p>
+                <div class="feature1-3__tag">
+                  <span class="material-symbols-outlined icon--16"
+                    >favorite</span
+                  >
+                  <span>保存料・砂糖不使用・毎日手作り</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- いもっちのおすすめ -->
+      <section class="section section--white section--relative" id="recommend">
+        <div class="container">
+          <div class="section-head section-head--narrow">
+            <span class="section-head__en">RECOMMEND</span>
+            <h2>いもっちのおすすめ</h2>
+            <div class="section-head__line"></div>
+            <p>農家だからこそ届けられる、極上のおいも体験</p>
+          </div>
+
+          <div class="recommend">
+            <div class="recommend__grid">
+              <div class="recommend__visual">
+                <div class="recommend__photo">
+                  <img
+                    alt="さつまいもモンブラン"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWb0p3Hsu7xjjuS3wcTjwvSCwV5ufI4xttRq_vVQIzj2cP_j0qYxYcJW6eOjh-JbxYi1EHuLUqCqytmQO-yFar5CuE3IUMpqcQ36dksIxAX5MhOShJGAkG0NAgVKIJx18lZ8AguPczkABpovrYvSUfjLD6nUfQDXihSk7sN_1rsI7FjvFq9QlszpbGHxFmuHZSR-kDzWvv0dxqNGRUG622tqLISAENi5XV3872dDQ"
+                  />
+                  <div class="pill pill--pink">
+                    <span class="material-symbols-outlined icon--14"
+                      >auto_awesome</span
+                    >季節限定・秋・冬のスペシャリテ
+                  </div>
+                </div>
+              </div>
+
+              <div class="recommend__body">
+                <div class="recommend__title-box">
+                  <h3 class="recommend__title">さつまいもモンブラン</h3>
+                  <p class="recommend__catch">
+                    絹糸のような極細ペーストと濃厚な蜜芋の豊かな風味
+                  </p>
+                </div>
+                <div class="price">
+                  <!-- 1行目：特別価格 -->
+                  <div class="price__row">
+                    <div class="pill pill--accent">
+                      <span class="material-symbols-outlined icon--14"
+                        >campaign</span
+                      >11/1～11/30 特別価格
+                    </div>
+                    <span class="price__now">¥750</span>
+                    <span class="price__now-tax">（税込）</span>
+                  </div>
+
+                  <!-- 2行目：通常価格 -->
+                  <div class="price__row">
+                    <span class="price__old-label">通常価格</span>
+                    <span class="price__old">¥850</span>
+                    <span class="price__old-tax">（税込）</span>
+                  </div>
+                  <p class="recommend__desc">
+                    ご注文を受けてから絞る極細1mmの絹糸ペースト。サクサクの自家製メレンゲと濃厚なカスタードが、熟成さつまいもの豊かな風味と芳醇な甘みを際立たせる、当カフェ一番人気の看板スイーツです。口に入れた瞬間にふわりと広がる芋の香りと、とろけるようなくちどけをお楽しみください。
+                  </p>
+                </div>
+                <div class="recommend__buttons">
+                  <a class="btn btn--primary btn--md" href="#menu">
+                    <span>メニューをもっと見る</span>
+                    <span class="material-symbols-outlined icon--16"
+                      >arrow_downward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- メニュー -->
+      <section class="section section--tint" id="menu">
+        <div class="container">
+          <div class="menu-head">
+            <div class="section-head section-head--narrow">
+              <span class="section-head__en">CAFE MENU</span>
+              <h2>おいもづくしのメニュー</h2>
+              <div class="section-head__line"></div>
+              <p>
+                農園の恵みをたっぷり使った、焼きたて・手作りカフェスイーツ＆お料理
+              </p>
+            </div>
+          </div>
+          <div class="all-tax">
+            <span class="pill pill--gold">全て税込</span>
+          </div>
+
+          <div class="menu-grid">
+            <!-- 1 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="焼き芋食べ比べセット"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj0lqznDF707DsHAjrcj5s023zpN_nzTjFnXo3BtQgh0hhvz0SkolHh4pmuaVJqmoWR3kFvb4wyjwnaHMzHtHiKl34WLXZ09tcccdNXhJLW9uFM7J8Vb6U-uwPETEIMS7JhNmKCd_kgg2WAjQimjwdrLGPj9ynUhet3h5499lGW9COi7bJ6J_RXkwnDanYle-glhzVqA0CTqKZCZCXLMLU8ewHSEfikJc1sL7qFzk"
+                />
+                <div class="hero__label">
+                  <span class="hero__dot"></span>名物 薪窯熟成蜜芋
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>焼き芋食べ比べセット</h3>
+                    <span class="menu-card__price">¥750 </span>
+                  </div>
+                  <p class="menu-card__desc">
+                    紅はるか（極蜜）、シルクスイート（滑らか）、鳴門金時（ほくほく）のミニ3種アソート。食感と甘みの違いを贅沢に。
+                  </p>
+                </div>
+                <div class="menu-card__note">温・冷 選択可</div>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="さつまいもモンブラン"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWb0p3Hsu7xjjuS3wcTjwvSCwV5ufI4xttRq_vVQIzj2cP_j0qYxYcJW6eOjh-JbxYi1EHuLUqCqytmQO-yFar5CuE3IUMpqcQ36dksIxAX5MhOShJGAkG0NAgVKIJx18lZ8AguPczkABpovrYvSUfjLD6nUfQDXihSk7sN_1rsI7FjvFq9QlszpbGHxFmuHZSR-kDzWvv0dxqNGRUG622tqLISAENi5XV3872dDQ"
+                />
+                <div class="pill pill--pink">
+                  <span class="material-symbols-outlined icon--14"
+                    >auto_awesome</span
+                  >季節限定・秋・冬のスペシャリテ
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>さつまいもモンブラン</h3>
+                    <div class="menu-card__sale">
+                      <div class="menu-card__sale-now">
+                        <small>特別価格</small><strong>￥750</strong>
+                      </div>
+                      <div class="menu-card__sale-old">
+                        通常価格<s>￥850</s>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="menu-card__desc">
+                    注文を受けてから絞る1mm極細ペースト。サクサクのメレンゲと濃厚カスタードがさつまいもの風味を引き立てます。
+                  </p>
+                </div>
+                <div class="menu-card__note">生搾り・数量限定</div>
+              </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="おいもパフェ"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO9G5UYASq3rA2BnX7K8cMoEerE5wmatXWiVZhCXoYFNcqJRDUoOqzzAh3SI1gmwSDn9kFdTj4ZswzoW6YxO5PesYTF2LhRpFbafm_pm8kdSiQNGaekr1o8HJ5U9hHjwxPtC4R-akrq06AfpWD7NPkNsmbssViOi83S5hE-uMpcXD1StWrS7Ldg4hGe0LtzICs5VQXZquSeAhsnXuY6LycZXo4Jfsl1T0aVWgem7w"
+                />
+                <span class="pill pill--accent pill--float">カフェ限定</span>
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>おいもパフェ</h3>
+                    <span class="menu-card__price">¥920</span>
+                  </div>
+                  <p class="menu-card__desc">
+                    濃厚おいもアイス、大学芋、紫芋プリン、グラノーラを重ねた贅沢パフェ。層ごとに異なる食感が楽しめます。
+                  </p>
+                </div>
+                <div class="menu-card__note">カフェイートイン限定</div>
+              </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="さつまいもと農園野菜のスパイスカレー"
+                  src="img/menu4.jpg"
+                />
+                <span class="pill pill--accent pill--float">ランチ名物</span>
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>さつまいもと農園野菜のスパイスカレー</h3>
+                    <span class="menu-card__price">¥1,180</span>
+                  </div>
+                  <p class="menu-card__desc">
+                    じっくりローストした甘いさつまいもと季節の採れたて根菜が溶け込む、スパイス香る特製ファームカレー。
+                  </p>
+                </div>
+                <div class="menu-card__note">11:00〜14:00 ランチ限定</div>
+              </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="ほくほく蜜芋と旬野菜のポタージュプレート"
+                  src="img/menu5.jpg"
+                />
+                <span class="pill pill--plum pill--float"
+                  >季節限定プレート</span
+                >
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>ほくほく蜜芋と旬野菜のポタージュプレート</h3>
+                    <span class="menu-card__price">¥1,100</span>
+                  </div>
+                  <p class="menu-card__desc">
+                    とろける濃厚さつまいもポタージュに香ばしい自家製パンと農園サラダを添えた心温まるプレート。
+                  </p>
+                </div>
+                <div class="menu-card__note">パン・サラダ付き</div>
+              </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="menu-card">
+              <div class="menu-card__img">
+                <img
+                  alt="おいもドリンク（ラテ / シェイク）"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqk0JZgIlM3PDcaTcweMfFHvfywvXxblLFXCd30cVSyY241NrjFj9XIBaYbRN4QuecLHy7L-Ojb2xGkKyZU087FqChdeskGAi_glN5yjNgn79dBt-KPcZYfnjXUZqzKsG_KzaFJlCy1h7jo3k8ypEpxuP6lJ4pLDEMD3b22xCJV-b8bMQVFfPKuB3iyWF-ptox6EC8PqCvOOLW8QKpEdP-yW2nYEYl9dJCVGlG9JA"
+                />
+                <span class="pill pill--accent pill--float">人気ドリンク</span>
+              </div>
+              <div class="menu-card__body">
+                <div>
+                  <div class="menu-card__row">
+                    <h3>おいもドリンク（ラテ / シェイク）</h3>
+                    <span class="menu-card__price">¥550</span>
+                  </div>
+                  <p class="menu-card__desc">
+                    焼き芋ペーストと地元濃厚生乳をブレンド。冬はシナモン香るホットラテ、秋口は飲むスイートポテトシェイクが人気です。
+                  </p>
+                </div>
+                <div class="menu-card__note">テイクアウトOK</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- オンラインショップ -->
+      <section class="section section--white" id="shop">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-head__en">ONLINE SHOP</span>
+            <h2>おうちでも、いもっちのおいしさを。</h2>
+            <div class="section-head__line"></div>
+            <p>
+              農園で焼き上げた感動の蜜芋を急速冷凍。全国の食卓へ、できたての甘さと幸せをお届けします。
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <div class="product">
+              <div>
+                <div class="product__img">
+                  <img src="img/onlineshop1.jpg" alt="極蜜冷凍焼き芋セット" />
+                  <span class="pill pill--accent pill--float"
+                    >通販一番人気</span
+                  >
+                </div>
+                <div class="product__info">
+                  <h3>極蜜 冷凍焼き芋セット（1.5kg）</h3>
+                  <p>
+                    レンジで温めればアツアツの蜜芋、半解凍で「冷やし焼き芋アイス」として2通り楽しめる人気No.1商品。
+                  </p>
+                  <div class="product__price">
+                    ¥3,480 <small>（税込・送料別）</small>
+                  </div>
+                </div>
+              </div>
+              <div class="product__action">
+                <a
+                  class="btn-online btn-online--outline btn-online--block"
+                  href="404.html"
+                  ><span class="material-symbols-outlined icon--16"
+                    >shopping_cart</span
+                  >カートに入れる</a
+                >
+              </div>
+            </div>
+
+            <div class="product">
+              <div>
+                <div class="product__img">
+                  <img
+                    src="img/onlineshop2.jpg"
+                    alt="特製スイートポテト詰め合わせ（6個入）"
+                  />
+                  <span class="pill pill--plum pill--float">ギフトに最適</span>
+                </div>
+                <div class="product__info">
+                  <h3>特製スイートポテト詰め合わせ（6個入）</h3>
+                  <p>
+                    紅はるかとシルクスイートの2つの品種を食べ比べできる、上品な木箱風ボックス入りの手土産ギフト。
+                  </p>
+                  <div class="product__price">
+                    ¥2,800 <small>（税込・送料別）</small>
+                  </div>
+                </div>
+              </div>
+              <div class="product__action">
+                <a
+                  class="btn-online btn-online--outline btn-online--block"
+                  href="404.html"
+                  ><span class="material-symbols-outlined icon--16"
+                    >shopping_cart</span
+                  >カートに入れる</a
+                >
+              </div>
+            </div>
+
+            <div class="product">
+              <div>
+                <div class="product__img">
+                  <img src="img/onlineshop3.jpg" alt="いもっち　おやつ満喫便" />
+                </div>
+                <div class="product__info">
+                  <h3>いもっち おやつ満喫便</h3>
+                  <p>
+                    カリカリチップス2袋、濃厚おいもバタージャム1瓶、ドリップ珈琲バッグが入ったおうちカフェセット。
+                  </p>
+                  <div class="product__price">
+                    ¥2,400 <small>（税込・送料別）</small>
+                  </div>
+                </div>
+              </div>
+              <div class="product__action">
+                <a
+                  class="btn-online btn-online--outline btn-online--block"
+                  href="404.html"
+                  ><span class="material-symbols-outlined icon--16"
+                    >shopping_cart</span
+                  >カートに入れる</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- アクセス -->
+      <section class="section section--white" id="access">
+        <div class="container">
+          <div class="section-head section-head--narrow">
+            <span class="section-head__en">LOCATION &amp; ACCESS</span>
+            <h2>いもっちへのアクセス</h2>
+            <div class="section-head__line"></div>
+            <p>豊かな緑と山々に囲まれた、静かな農園でお待ちしております。</p>
+          </div>
+
+          <div class="access">
+            <div class="shop-info">
+              <div>
+                <div class="shop-info__head">
+                  <div class="shop-info__icon">
+                    <span class="material-symbols-outlined">storefront</span>
+                  </div>
+                  <div>
+                    <h3>いもっち</h3>
+                  </div>
+                </div>
+                <dl class="info-list">
+                  <div class="info-list__row">
+                    <dt>
+                      <span class="material-symbols-outlined icon--16"
+                        >pin_drop</span
+                      >所在地
+                    </dt>
+                    <dd>〒501-2113 岐阜県山県市高木１０００−１</dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>
+                      <span class="material-symbols-outlined icon--16"
+                        >event</span
+                      >営業期間
+                    </dt>
+                    <dd>
+                      <span class="info-list__season"
+                        >シーズン限定営業（9月中旬 〜 翌年2月頃まで）</span
+                      >
+                    </dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>
+                      <span class="material-symbols-outlined icon--16"
+                        >schedule</span
+                      >営業時間
+                    </dt>
+                    <dd>
+                      10:00 〜 17:00（L.O. 16:30）<small
+                        >※お芋が無くなり次第終了</small
+                      >
+                    </dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>
+                      <span class="material-symbols-outlined icon--16"
+                        >calendar_today</span
+                      >定休日
+                    </dt>
+                    <dd>火曜日・水曜日（祝日の場合は営業・翌日振替）</dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>
+                      <span class="material-symbols-outlined icon--16"
+                        >directions_car</span
+                      >駐車場
+                    </dt>
+                    <dd>専用無料駐車場 25台完備（大型車・バイク駐輪可）</dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="shop-info__note">
+                <span class="material-symbols-outlined">info</span>
+                <span>東海環状自動車道「山県IC」よりお車で約5分。</span>
+              </div>
+            </div>
+
+            <div class="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3247.926555698914!2d136.77884647482793!3d35.50609423957638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6003ab2ed14d5539%3A0x69c788c1f62f2000!2z5bGx55yM5biC5b255omA!5e0!3m2!1sja!2sjp!4v1794711150343!5m2!1sja!2sjp"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="logo" href="#">
+              <div class="logo__mark">
+                <span class="material-symbols-outlined icon--20"
+                  >local_cafe</span
+                >
+              </div>
+              <div class="logo__text">
+                <span class="logo__name">いもっち</span>
+                <span class="logo__sub">さつまいもカフェ</span>
+              </div>
+            </a>
+            <p class="footer__desc">
+              さつまいも農家夫婦が営む小さなさつまいも専門カフェ。岐阜県山県市の清流と豊かな自然の中で、至福のおいも時間をお届けします。
+            </p>
+          </div>
+          <div class="footer__nav">
+            <h4>NAVIGATION</h4>
+            <ul class="footer__links">
+              <li><a href="#concept">コンセプト</a></li>
+              <li><a href="#recommend">いもっちのおすすめ</a></li>
+              <li><a href="#menu">メニュー</a></li>
+              <li><a href="#shop">オンラインショップ</a></li>
+              <li><a href="#access">アクセス</a></li>
+            </ul>
+          </div>
+          <div class="footer__connect">
+            <h4>CONNECT</h4>
+            <div class="footer__buttons">
+              <a
+                class="btn-instagram btn-instagram--white btn-instagram--sm"
+                href="https://instagram.com"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <i class="fa-brands fa-instagram"></i
+                ><span>公式 Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+  
+        <ul class="footer__legal">
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          <li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+        </ul>
+        <p class="footer__copy">
+          &copy;2026 さつまいもカフェ いもっち All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

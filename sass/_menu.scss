@@ -1,0 +1,231 @@
+@charset "UTF-8";
+
+@use "variables" as *;
+@use "mixin" as*;
+
+// ---------- メニュー ----------
+.menu-head {
+  @include md {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.all-tax {
+  text-align: right;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  @include sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include lg {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid $c-border;
+  border-radius: $radius-md;
+  overflow: hidden;
+  transition: all 0.3s;
+  opacity: 0;
+
+  &__img {
+    position: relative;
+    height: 14rem;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%; /* 枠の高さいっぱいにする */
+      object-fit: cover; /* 縦横比を保ったまま、枠を埋める */
+      display: block;
+    }
+  }
+  &__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1.5rem;
+  }
+  &__row {
+    // display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  h3 {
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+  &__price {
+    display: block;
+    text-align: right;
+    flex-shrink: 0;
+    font-size: 1.125rem;
+    font-weight: 800;
+    color: $c-primary-dark;
+  }
+  &__desc {
+    margin-top: 0.625rem;
+    font-size: 0.75rem;
+    color: $c-text-sub;
+    line-height: 1.625;
+  }
+  &__note {
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba($c-border, 0.5);
+    font-size: 11px;
+    font-weight: 700;
+    color: $c-brown;
+  }
+
+  // 特別価格の表示
+  &__sale {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-shrink: 0;
+    line-height: 1.25;
+    &-now {
+      display: flex;
+      align-items: baseline;
+      gap: 0.25rem;
+    }
+    &-now small {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: $c-brown;
+    }
+    &-now strong {
+      font-size: 1.125rem;
+      font-weight: 800;
+      color: $c-primary-dark;
+    }
+    &-old {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: $c-gray;
+    }
+    &-old s {
+      font-size: 1.125rem;
+      font-weight: 800;
+    }
+  }
+}
+
+.menu-card-in {
+  animation: menu-card-in 1s ease-out 0s 1 normal forwards;
+}
+
+@keyframes menu-card-in {
+	0% {
+		transform: translateY(100px);
+    opacity: 0;
+	}
+
+	100% {
+		transform: translateY(20px);
+    opacity: 1;
+	}
+}
+
+// ---------- メニュー：スマホ用スライダー（Slick） ----------
+// ※ .slick-initialized は 639px 以下のときだけ付くので、
+//    ここにはメディアクエリを書かなくてOK
+
+.menu-grid.slick-initialized {
+  display: block; // グリッドの指定をやめる
+  margin-bottom: 3rem; // ドットを置くすき間
+
+  // 横に並べて、高さをそろえる
+  .slick-track {
+    display: flex;
+  }
+
+  .slick-slide {
+    height: auto;
+    padding: 0 0.5rem; // カードとカードの間（gap の代わり）
+
+    > div {
+      height: 100%;
+    }
+  }
+
+  // Slick がカードに付ける display:inline-block を打ち消す
+  .menu-card {
+    display: flex !important;
+    height: 100%;
+    opacity: 1; // 最初は透明の設定を、スライダーでは無効にする
+    animation: none;
+    transform: none;
+  }
+
+  // ドット（●●●）
+  .slick-dots {
+    bottom: -2.25rem;
+
+    li button:before {
+      font-size: 0.75rem;
+      color: $c-primary;
+      opacity: 0.3;
+    }
+
+    li.slick-active button:before {
+      color: $c-primary-dark;
+      opacity: 1;
+    }
+  }
+}
+
+// 矢印ボタン
+.menu-slider__arrow {
+  position: absolute;
+  top: 7rem; // 写真（高さ14rem）の真ん中あたり
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem; // 指で押しやすい大きさ
+  height: 3rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(#fff, 0.95);
+  color: $c-primary;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background 0.2s, color 0.2s;
+
+  .material-symbols-outlined {
+    font-size: 1.75rem;
+  }
+
+  &:hover {
+    background: $c-primary;
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $c-accent;
+    outline-offset: 2px;
+  }
+
+  &--prev {
+    left: 0.25rem;
+  }
+  &--next {
+    right: 0.25rem;
+  }
+}

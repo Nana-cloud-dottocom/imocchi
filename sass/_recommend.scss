@@ -1,0 +1,164 @@
+@charset "UTF-8";
+
+@use "variables" as *;
+@use "mixin" as*;
+
+// ---------- おすすめ ----------
+.recommend {
+  padding: 1.5rem;
+  background: $c-tint;
+  border: 1px solid $c-border;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  opacity: 0;
+  @include md {
+    padding: 2.5rem;
+  }
+  @include lg {
+    padding: 3rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    @include lg {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+    }
+  }
+  &__visual {
+    position: relative;
+  }
+  &__photo {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: $radius-md;
+    overflow: hidden;
+    border: 2px solid #fff;
+    background: #fff;
+    @include md {
+      border-radius: $radius-lg;
+    }
+
+    img {
+    width: 100%;
+    height: 100%; /* 枠の高さいっぱいにする */
+    object-fit: cover; /* 縦横比を保ったまま、枠を埋める */
+    display: block;
+  }
+    .material-symbols-outlined {
+      color: $c-primary-dark;
+    }
+  }
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  &__title-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.25;
+    @include md {
+      font-size: 1.875rem;
+    }
+  }
+  &__catch {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: $c-primary;
+    @include md {
+      font-size: 1rem;
+    }
+  }
+  &__desc {
+    font-size: 0.75rem;
+    color: $c-text-sub;
+    line-height: 1.625;
+    @include md {
+      font-size: 0.875rem;
+    }
+  }
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 0.5rem;
+  }
+  
+.price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba($c-border, 0.8);
+
+  &__row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  &__label {
+    padding: 0.125rem 0.5rem;
+    border-radius: $radius-full;
+    background: $c-accent-light;
+    color: $c-brown;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  &__now {
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: $c-primary-dark;
+    @include md {
+      font-size: 2.25rem;
+    }
+  }
+  &__now-tax {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: $c-text-sub;
+  }
+  &__old-tax {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: $c-gray;
+  }
+  &__old-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $c-text-sub;
+  }
+  &__old {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: $c-gray;
+    text-decoration: line-through;
+  }
+} 
+}
+
+.recommend-in {
+    animation: recommend-in 0.5s ease-out 0s 1 forwards;
+  }
+
+  @keyframes recommend-in {
+    0% {
+      transform: scale(0.1);
+      opacity: 0;
+    }
+
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
