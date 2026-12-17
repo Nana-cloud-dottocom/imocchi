@@ -48,7 +48,7 @@ ul { list-style: none; }
 
 // ---------- ヘッダー ----------
 .header {
-  background: rgba($c-bg, 0.95);
+   background-color: $c-bg;
   border-bottom: 1px solid rgba($c-border, 0.8);
 
   &__inner {

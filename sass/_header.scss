@@ -5,8 +5,8 @@
 .header {
   position: sticky;
   top: 0;
-  z-index: 50;
-  background: rgba(255, 253, 249, 0.95);
+  z-index: 100;
+  background-color: $c-bg;
   border-bottom: 1px solid rgba($c-border, 0.8);
 
   &__inner {
