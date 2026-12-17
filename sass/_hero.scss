@@ -1,7 +1,7 @@
 @charset "UTF-8";
 
 @use "variables" as *;
-@use "mixin" as*;
+@use "mixin" as *;
 
 // ---------- ヒーロー ----------
 .hero {
@@ -33,10 +33,10 @@
   //   display: flex;
   //   flex-direction: column;
   //   align-items: center;       /* ふだん:中央揃え */
-  //   text-align: center;  
+  //   text-align: center;
   //   @include lg {
   //     align-items: flex-start; /* 1024px以上:左揃え */
-  //     text-align: left;    
+  //     text-align: left;
   //   }
   // }
   // &__tag {
@@ -96,73 +96,76 @@
   &__photo {
     width: 100%;
     position: relative;
-    aspect-ratio: 4 / 3;
+    // aspect-ratio: 4 / 3;
     height: calc(100vh - 80px);
     // border-radius: 1.25rem  ;
     overflow: hidden;
     align-items: center;
 
     .fade {
-    li {
-      width: 100%;
-      
-      position: absolute;
-      top: 0;
-      right: 0;
-      opacity: 0;
-      animation: fade 15s infinite;
-
-      &:nth-child(1) {
-        animation-delay: 0s;
-      }
-      &:nth-child(2) {
-        animation-delay: 5s;
-      }
-      &:nth-child(3) {
-        animation-delay: 10s;
-      }
-
-      img {
+      li {
         width: 100%;
-        height: calc(100vh - 80px);
-        object-fit: cover;
-        object-position: 50% 50%;  
-        display: block;
+
+        position: absolute;
+        top: 0;
+        right: 0;
+        opacity: 0;
+        animation: fade 15s infinite;
+
+        &:nth-child(1) {
+          animation-delay: 0s;
+        }
+        &:nth-child(2) {
+          animation-delay: 5s;
+        }
+        &:nth-child(3) {
+          animation-delay: 10s;
+        }
+
+        img {
+          width: 100%;
+          height: calc(100vh - 80px);
+          object-fit: cover;
+          object-position: 50% 60%;
+        }
+
+        &:nth-child(3) img {
+          object-position: 60% 50%;
+        } // 3枚目
+
+        // &::after {
+        //   content: "";
+        //   position: absolute;
+        //   top: 0;
+        //   bottom: 0;
+        //   left: 0;
+        //   right: 0;
+        //   box-shadow: inset 0px 0px 20px 20px $c-tint;
+        // }
       }
 
-      // &::after {
-      //   content: "";
-      //   position: absolute;
-      //   top: 0;
-      //   bottom: 0;
-      //   left: 0;
-      //   right: 0;
-      //   box-shadow: inset 0px 0px 20px 20px $c-tint;
-      // }
+      @keyframes fade {
+        0% {
+          opacity: 0;
+        }
+
+        15% {
+          opacity: 1;
+        }
+
+        30% {
+          opacity: 1;
+        }
+
+        45% {
+          opacity: 0;
+        }
+
+        100% {
+          opacity: 0;
+        }
+      }
     }
-
-    @keyframes fade {
-      0% {
-        opacity: 0;
-      }
-
-      15% {
-        opacity: 1;
-      }
-
-      30% {
-        opacity: 1;
-      }
-
-      45% {
-        opacity: 0;
-      }
-
-      100% {
-        opacity: 0;
-      }
-    }
-  }
   }
   &__label {
     @include flex(center, flex-start, 0.375rem);
@@ -220,4 +223,3 @@
     opacity: 0.5;
   }
 }
-
